@@ -374,6 +374,13 @@
     <script src="{{url_for('static_content', group='js', filename='search-modal.js')}}" defer></script>
     <script src="{{url_for('static_content', group='js', filename='toast.js')}}"></script>
     <script src="{{url_for('static_content', group='js', filename='flask-toast-bridge.js')}}" defer></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('textarea').forEach(function (el) {
+            el.spellcheck = true;
+        });
+    });
+    </script>
   </body>
 
 </html>
